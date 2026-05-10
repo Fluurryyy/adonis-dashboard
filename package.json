@@ -1,15 +1,9 @@
 {
-  "name": "webapp",
+  "name": "adonis-dashboard",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Adonis MVP Dashboard",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "echo 'No build step needed for static site'"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devDependencies": {
-    "wrangler": "^4.90.0"
-  }
+  "dependencies": {}
 }
