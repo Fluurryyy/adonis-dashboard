@@ -1,6 +1,3 @@
-name = "adonis-dashboard"
-main = "index.html"
-compatibility_date = "2026-05-10"
-
-[site]
-bucket = "."
+[build]
+command = "sh build.sh"
+output_directory = "dist"
