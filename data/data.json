@@ -1,0 +1,78 @@
+{
+  "week": 20,
+  "dateRange": "11.05.–17.05.2026",
+  "lastUpdated": "2026-05-10T21:45:00Z",
+  
+  "macros": {
+    "protein": 142,
+    "carbs": 215,
+    "fats": 68,
+    "calories": 2180
+  },
+  
+  "health": {
+    "weight": 83.0,
+    "sleep": 7.5,
+    "energy": 8,
+    "foot": "2/10"
+  },
+  
+  "schedule": [
+    {
+      "day": "Montag",
+      "type": "Rest Day",
+      "detail": "Erholung & Meal Prep",
+      "status": "rest",
+      "label": "Rest"
+    },
+    {
+      "day": "Dienstag",
+      "type": "Field Training",
+      "detail": "Technik-Drills, Solo",
+      "status": "upcoming",
+      "label": "Heute"
+    },
+    {
+      "day": "Mittwoch",
+      "type": "Gym — Oberkörper",
+      "detail": "Bankdrücken, Rudern, Schulter",
+      "status": "upcoming",
+      "label": "Morgen"
+    },
+    {
+      "day": "Donnerstag",
+      "type": "Field Training",
+      "detail": "Ballkontrolle, Dribbling",
+      "status": "upcoming",
+      "label": "Anstehend"
+    },
+    {
+      "day": "Freitag",
+      "type": "Gym — Beine LEICHT",
+      "detail": "Bulgarian Split, Fuß-schonend",
+      "status": "upcoming",
+      "label": "Anstehend"
+    },
+    {
+      "day": "Samstag",
+      "type": "Rest Day",
+      "detail": "Aktive Erholung",
+      "status": "rest",
+      "label": "Rest"
+    },
+    {
+      "day": "Sonntag",
+      "type": "Spieltag",
+      "detail": "Heimspiel — 14:00 Uhr",
+      "status": "upcoming",
+      "label": "Wichtig"
+    }
+  ],
+  
+  "pdfs": {
+    "wochenplan": "/pdfs/wochenplan-kw20.pdf",
+    "gym": "/pdfs/gym-plan-kw20.pdf",
+    "field": "/pdfs/field-plan-kw20.pdf",
+    "ernaehrung": "/pdfs/ernaehrungsplan-kw20.pdf"
+  }
+}

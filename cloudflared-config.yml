@@ -1,0 +1,7 @@
+tunnel: 2a5a735b-8077-405e-bccb-a7727595621c
+credentials-file: /data/.openclaw/workspace/webapp/cloudflared-credentials.json
+
+ingress:
+  - hostname: adonis-dashboard.floschwarz.workers.dev
+    service: http://localhost:8081
+  - service: http_status:404
